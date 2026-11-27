@@ -2,12 +2,28 @@
 
 **AI Solutions Architect · Data Scientist**
 
-I'm a PhD candidate at The University of Tokyo and a 2025 Google PhD Fellow. I build AI decision-support systems and study how people use AI recommendations, from approving an agent's proposed actions to adjusting an electricity demand forecast.
+I build AI decision-support systems and study how people act on AI recommendations. I'm a PhD candidate at The University of Tokyo and a 2025 Google PhD Fellow.
 
-[Full résumé and portfolio](https://www.yichuanzhang.net/resume) · [LinkedIn](https://www.linkedin.com/in/yichuan-zhang-305aa618a)
+[Résumé & portfolio](https://www.yichuanzhang.net/resume) · [LinkedIn](https://www.linkedin.com/in/yichuan-zhang-305aa618a)
 
-## Selected work
+## Selected projects
 
-- **Cruise procurement platform** — I designed and built a full-stack platform that connects eight procurement stages. Users review and approve actions proposed by a tool-using LLM agent. [Case study](https://www.yichuanzhang.net/projects/cruise-digital-transformation) · [Procurement code](https://github.com/Terryzhang-jp/curise_fullstack_project)
-- **IP collaboration screening** — I co-developed a prototype that distinguishes overall market potential from relevance to a specific audience. We evaluated the shortlist on held-out data and withheld rankings where the evidence was weak. [Case study](https://www.yichuanzhang.net/projects/ip-collaboration-screening)
-- **Human–AI forecasting** — I led an eye-tracking study of how people adjust AI forecasts for electricity demand. Using mixed-effects models, I examined when the direction and magnitude of those adjustments improved or worsened accuracy. [Research overview](https://www.yichuanzhang.net/research/human-ai-collaboration-forecasting) · [Journal article](https://doi.org/10.1080/10447318.2026.2685232)
+### Cruise procurement platform
+
+Designed and built a full-stack platform covering eight procurement stages, from request intake to settlement. The LLM agent uses domain tools and asks users to approve proposed actions before execution.
+
+[Procurement source code](https://github.com/super-terryzhang/curise_agent) · [Architecture & case study](https://www.yichuanzhang.net/projects/cruise-digital-transformation)
+
+### IP collaboration screening
+
+Co-developed a prototype that scores licensing candidates on market potential, audience lift, and affinity. We evaluated the shortlist on held-out data and withheld rankings where the evidence was weak.
+
+[Method & case study](https://www.yichuanzhang.net/projects/ip-collaboration-screening)
+
+## Selected research
+
+### Human–AI forecasting
+
+Led an eye-tracking study on how people adjust AI forecasts for electricity demand. Our mixed-effects analysis showed that larger corrections could improve or worsen forecasts depending on the direction of the adjustment. First author, *International Journal of Human–Computer Interaction* (2026).
+
+[Journal article](https://doi.org/10.1080/10447318.2026.2685232) · [Data & materials](https://doi.org/10.17605/OSF.IO/A5T8X) · [Research overview](https://www.yichuanzhang.net/research/human-ai-collaboration-forecasting)
